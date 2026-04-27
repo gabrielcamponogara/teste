@@ -1,2 +1,1 @@
-# teste
-projeto teste
+teste → exemplo-basico-java
